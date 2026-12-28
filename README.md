@@ -45,3 +45,10 @@ pytest -q
 
 ## PostgreSQL
 `.env` ichidagi `DATABASE_URL` ni PostgreSQL ulanish manziliga almashtiring. Render'da `DATABASE_URL` ni Environment Variables orqali kiriting. Maxfiy qiymatlarni GitHub'ga yuklamang.
+
+## Testing
+
+Run the automated tests:
+
+```bash
+python -m pytest -v
